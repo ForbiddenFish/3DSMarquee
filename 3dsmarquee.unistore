@@ -1,0 +1,48 @@
+{
+  "storeInfo": {
+    "title": "3DSMarquee Store",
+    "author": "Forbidden Fish",
+    "description": "UniStore for 3DSMarquee by Forbidden Fish",
+    "file": "3dsmarquee.unistore",
+    "url": "https://raw.githubusercontent.com/ForbiddenFish/3dsmarquee/main/3dsmarquee.unistore",
+    "sheet": "",
+    "sheetURL": "",
+    "version": 3,
+    "revision": 1
+  },
+  "storeContent": [
+    {
+      "info": {
+        "title": "3DSMarquee",
+        "author": "Forbidden Fish",
+        "description": "Status marquee utility for convention booths, desks, and similar setups.",
+        "version": "1.0.0",
+        "category": ["Utility"],
+        "console": ["3DS"],
+        "icon_index": 0,
+        "sheet_index": 0
+      },
+      "Install 3DSMarquee (CIA)": [
+        {
+          "type": "downloadFile",
+          "file": "https://github.com/ForbiddenFish/3dsmarquee/releases/download/v1.0.0/3dsmarquee.cia",
+          "output": "sdmc:/cias/3dsmarquee.cia",
+          "message": "Downloading 3dsmarquee.cia..."
+        },
+        {
+          "type": "installCia",
+          "file": "/cias/3dsmarquee.cia",
+          "message": "Installing 3dsmarquee.cia..."
+        }
+      ],
+      "Install 3DSMarquee (3DSX)": [
+        {
+          "type": "downloadFile",
+          "file": "https://github.com/ForbiddenFish/3dsmarquee/releases/download/v1.0.0/3dsmarquee.3dsx",
+          "output": "%3DSX%/3dsmarquee.3dsx",
+          "message": "Downloading 3dsmarquee.3dsx..."
+        }
+      ]
+    }
+  ]
+}
