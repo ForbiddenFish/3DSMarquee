@@ -1,0 +1,42 @@
+BasicInfo:
+  Title                   : "3DSMarquee"
+  ProductCode             : "CTR-H-MRQE"
+  Logo                    : Nintendo
+
+TitleInfo:
+  Category                : Application
+  UniqueId                : 0xFF101
+
+Option:
+  UseOnSD                 : true
+  FreeProductCode         : true
+  EnableCrypt             : false
+
+SystemControlInfo:
+  StackSize               : 0x8000
+
+AccessControlInfo:
+  CoreVersion               : 2
+  DescVersion               : 2
+  Priority                : 16
+  MemoryType              : Application
+  SystemMode              : 64MB
+  HandleTableSize         : 0x200
+  MemoryMapping           :
+    - 1f000000-1f5fffff:r
+  SystemCallAccess:
+    ArbitrateAddress: 34
+    Break: 60
+    CancelTimer: 28
+    ClearEvent: 25
+    CloseHandle: 35
+    ControlMemory: 1
+    QueryMemory: 2
+    ExitProcess: 3
+  ServiceAccessControl:
+    - APT:U
+    - fs:USER
+    - gsp::Gpu
+    - hid:USER
+    - cfg:u
+  ResourceLimitCategory   : APPLICATION
