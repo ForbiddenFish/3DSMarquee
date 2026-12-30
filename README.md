@@ -6,4 +6,4 @@
 2. Open **FBI** on your 3DS and go to **SD > cias > 3dsmarquee.cia**.
 3. Pick **Install CIA**, then launch **3DSMarquee** from the HOME Menu.
 
-*(If you already have an older version installed, delete it under **FBI > Titles** first before installing the new one.)*
+*(If you already have an older version installed, delete it under **FBI > Titles (or cias)** first before installing the new one.)*
