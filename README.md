@@ -2,6 +2,8 @@
 3DSMarquee is a Nintendo 3DS homebrew utility by Forbidden Fish designed to act as a status marquee for convention booths, desks, and similar setups.
 ## How to Install
 
+<img width="300" height="300" alt="qrcode" src="https://github.com/user-attachments/assets/45cd9959-4885-4b73-9d63-3c4f81f12df6" />
+
 1. Put `3dsmarquee.cia` into the `/cias/` folder on your 3DS SD card.
 2. Open **FBI** on your 3DS and go to **SD > cias > 3dsmarquee.cia**.
 3. Pick **Install CIA**, then launch **3DSMarquee** from the HOME Menu.
