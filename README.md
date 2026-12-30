@@ -1,7 +1,7 @@
 # 3DSMarquee
 3DSMarquee is a Nintendo 3DS homebrew utility by Forbidden Fish designed to act as a status marquee for convention booths, desks, and similar setups.
 
-*Note*: This project was primarily developed with AI/LLM assistance and tested on real Nintendo 3DS hardware.
+*Note:* This project was primarily developed with AI/LLM assistance and tested on real Nintendo 3DS hardware.
 ## How to Install
 
 <img width="300" height="300" alt="qrcode" src="https://github.com/user-attachments/assets/45cd9959-4885-4b73-9d63-3c4f81f12df6" />
