@@ -23,3 +23,5 @@
 1. Put `3dsmarquee.cia` into the `/cias/` folder on your 3DS SD card.
 2. Open **FBI** on your 3DS and go to **SD > cias > 3dsmarquee.cia**.
 3. Pick **Install CIA**, then launch **3DSMarquee** from the HOME Menu.
+
+**© 2026 Forbidden Fish**
