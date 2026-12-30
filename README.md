@@ -6,8 +6,14 @@
 
 <img width="300" height="300" alt="qrcode" src="https://github.com/user-attachments/assets/45cd9959-4885-4b73-9d63-3c4f81f12df6" />
 
+
+### Option 1: Install via QR Code (FBI)
+1. Ensure your 3DS is connected to the internet.
+2. Open **FBI** on your 3DS and select **Remote Install > Scan QR Code**.
+3. Point your 3DS camera at the QR code above and press **A** to confirm the installation.
+4. Once finished, press **HOME** and unwrap the **3DSMarquee** icon from your HOME Menu.
+
+### Option 2: Manual SD Card Install
 1. Put `3dsmarquee.cia` into the `/cias/` folder on your 3DS SD card.
 2. Open **FBI** on your 3DS and go to **SD > cias > 3dsmarquee.cia**.
 3. Pick **Install CIA**, then launch **3DSMarquee** from the HOME Menu.
-
-*(If you already have an older version installed, delete it under **FBI > Titles (or cias)** first before installing the new one.)*
