@@ -3,7 +3,7 @@
 
 *Note:* This project was primarily developed with AI/LLM assistance and tested on real Nintendo 3DS hardware.
 
-<img width="300" src="https://github.com/user-attachments/assets/a2ae5312-e34e-4044-91fb-dcb6baba66b4" />
+<img width="300" src="https://github.com/user-attachments/assets/aed4aa2b-3b92-4217-b942-42bb10198cd6" />
 
 
 *3DSMarquee running on a Nintendo 2DS*
