@@ -3,11 +3,11 @@
 
 *Note:* This project was primarily developed with AI/LLM assistance and tested on real Nintendo 3DS hardware.
 
-<img width="250" alt="3DSMarquee running on a 2DS" src="https://github.com/user-attachments/assets/be19ae1a-fe4b-4cdb-821b-5f85e36cabe7" />
+<img width="300" src="https://github.com/user-attachments/assets/a2ae5312-e34e-4044-91fb-dcb6baba66b4" />
+
 
 *3DSMarquee running on a Nintendo 2DS*
 
-*Note: This screenshot shows an older UI; the 'Up/Dn Msg' option visible on the bottom screen has since been removed as it was unnecessary.*
 
 
 ## How to Install
