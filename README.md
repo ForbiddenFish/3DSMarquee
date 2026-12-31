@@ -7,7 +7,7 @@
 
 *3DSMarquee running on a Nintendo 2DS*
 
-*Note: This screenshot shows an older UI; the 'Up/Dn Msg' option visible on the bottom screen has since been removed.*
+*Note: This screenshot shows an older UI; the 'Up/Dn Msg' option visible on the bottom screen has since been removed as it was unnecessary.*
 
 
 ## How to Install
